@@ -39,3 +39,24 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Segurança extra — chaves, segredos e artefatos de build
+.env
+.env.*
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.apk
+*.aab
+
+# Editores / Sistema Operacional
+.idea/
+.vscode/
+*.log
+Thumbs.db
+
+# Ignorar builds dos módulos locais
+modules/*/android/build/
+modules/*/android/.gradle/
+modules/*/android/.cxx/
+modules/*/ios/build/
