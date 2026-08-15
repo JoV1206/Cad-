@@ -179,7 +179,7 @@ All planned features have been implemented and validated on a physical device: d
 
 ## License
 
-Personal project, developed for learning and portfolio purposes.
+License MIT.
 
 ---
 
